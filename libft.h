@@ -6,13 +6,14 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 13:21:12 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 13:59:02 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:13:25 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
+#include <stddef.h>
 #include <unistd.h>
 #include <stdio.h>
 

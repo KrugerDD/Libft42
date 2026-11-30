@@ -6,20 +6,29 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:58:05 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 10:25:03 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:18:58 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "LIBFT_H"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
+	size_t	src_len;
 
-	while (src[i] && i < size - 1)
-	{
-		dst[] = src[i];
-		i++;
-	}
+	i = 0;
+	src_len = 0;
+	while (src[src_len])
+		src_len++;
 	if (size > 0)
+	{
+		while (src[i] && i < size - 1)
+		{
+			dst[i] = src[i];
+			i++;
+		}
 		dst[i] = '\0';
-	return (i);
+	}
+	return (src_len);
 }
