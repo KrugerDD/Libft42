@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:44:36 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:46:37 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:46:38 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {

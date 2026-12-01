@@ -6,11 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:58:05 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 17:18:58 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:48:51 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "LIBFT_H"
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {

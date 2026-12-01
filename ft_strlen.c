@@ -6,11 +6,13 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:49:27 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:55:26 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 09:04:26 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-size_t	ft_strlen(char *str)
+#include "libft.h"
+
+size_t	ft_strlen(const char *str)
 {
 	size_t	i;
 

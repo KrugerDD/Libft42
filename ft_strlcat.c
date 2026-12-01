@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:25:52 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 10:36:02 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:48:35 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {

@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:35:09 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 11:39:03 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 09:05:15 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 char	*ft_strrchr(const char *s, int c)
 {

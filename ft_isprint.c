@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:48:28 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:49:09 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:47:48 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isprint(int c)
 {

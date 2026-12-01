@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:47:17 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:47:54 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:47:15 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isascii(int c)
 {

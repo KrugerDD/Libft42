@@ -6,11 +6,13 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:30:42 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:41:08 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:46:57 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isalpha(int a)
+#include "libft.h"
+
+int	ft_isalpha(int c)
 {
 	if ((a >= 'A' && a <= 'Z') || (a >= 'a' && a <= 'z'))
 	{

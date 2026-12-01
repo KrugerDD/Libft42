@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:47:42 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 12:08:53 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 09:04:42 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {

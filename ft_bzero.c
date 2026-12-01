@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 16:48:56 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 17:09:49 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:46:20 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {

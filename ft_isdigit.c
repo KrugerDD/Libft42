@@ -6,9 +6,11 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 09:41:43 by hademirk          #+#    #+#             */
-/*   Updated: 2026/11/30 09:43:30 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/01 08:47:33 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {
