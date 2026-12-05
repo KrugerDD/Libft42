@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 11:35:09 by hademirk          #+#    #+#             */
-/*   Updated: 2026/12/01 09:05:15 by hademirk         ###   ########.fr       */
+/*   Created: 2026/12/01 20:16:06 by hademirk          #+#    #+#             */
+/*   Updated: 2026/12/03 10:14:34 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,18 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	int	i;
+	size_t			len;
+	unsigned char	lttr;
 
-	i = 0;
-	while (s[i])
-		i++;
-	while (i >= 0)
+	lttr = (unsigned char)c;
+	len = ft_strlen(s);
+	while (s[len] != lttr)
 	{
-		if (s[i] == (char)c)
-			return ((char *)&s[i]);
-		i--;
+		if (len == 0)
+		{
+			return (NULL);
+		}
+		len--;
 	}
-	return (NULL);
+	return ((char *)&s[len]);
 }
