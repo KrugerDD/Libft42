@@ -6,7 +6,7 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 17:06:21 by hademirk          #+#    #+#             */
-/*   Updated: 2026/12/03 10:24:01 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/09 12:19:24 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,9 +28,7 @@ int	ft_atoi(const char *nptr)
 	if (nptr[i] == '-' || nptr[i] == '+')
 	{
 		if (nptr[i] == '-')
-			sign = -1;
-		else if (nptr[i] == '+')
-			sign = 1;
+			sign = sign * -1;
 		i++;
 	}
 	while (nptr[i] >= '0' && nptr[i] <= '9')

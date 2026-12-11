@@ -6,12 +6,12 @@
 /*   By: hademirk <hademirk@student.42.tr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 15:44:34 by hademirk          #+#    #+#             */
-/*   Updated: 2026/12/05 18:07:10 by hademirk         ###   ########.fr       */
+/*   Updated: 2026/12/11 14:09:55 by hademirk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>s
+#include <stdlib.h>
 
 static	int	ft_size(int nb)
 {
